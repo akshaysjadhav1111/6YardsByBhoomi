@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Order Success - 6 Yards by Bhoomi</title>
+    <link rel="icon" href="favicon.ico" />
+    <link rel="stylesheet" href="https://use.typekit.net/lpe8txe.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <style>
+        @import url(https://db.onlinewebfonts.com/c/1dc8ecd8056a5ea7aa7de1db42b5b639?family=Gilroy-Regular);
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Gilroy-Regular";
+        }
+
+        body {
+            background: linear-gradient(135deg, #f4f4f4 0%, #fcfbfb 100%);
+            color: #000000;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .header {
+            margin-bottom: 40px;
+            border-bottom: 2px solid #5c1a1b;
+            padding-bottom: 20px;
+        }
+
+        .checkout-progress {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 30px;
+            gap: 20px;
+        }
+
+        .progress-step {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .progress-step.active {
+            color: #d4af37;
+        }
+
+        .progress-step.completed {
+            color: #28a745;
+        }
+
+        .progress-step i {
+            font-size: 1.2rem;
+        }
+
+        .header h1 {
+            font-size: 3rem;
+            color: #110101;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .header .subtitle {
+            color: #0e0000;
+            font-size: 1.4rem;
+            line-height: 2;
+        }
+
+        .order-success {
+            padding: 60px 20px;
+            animation: slideIn 0.5s ease-out;
+        }
+
+        .order-success .icon {
+            font-size: 5rem;
+            color: #28a745;
+            margin-bottom: 25px;
+            animation: bounce 0.6s ease-out;
+        }
+
+        .order-success h2 {
+            color: #d4af37;
+            margin-bottom: 15px;
+            font-size: 2.5rem;
+        }
+
+        .order-details {
+            background: rgba(212, 175, 55, 0.1);
+            padding: 20px;
+            border-radius: 15px;
+            margin: 30px auto;
+            max-width: 500px;
+            border: 2px solid rgba(212, 175, 55, 0.3);
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            color: #666;
+        }
+
+        .order-details strong {
+            color: #5c1a1b;
+        }
+
+        .confirmation-email {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px auto;
+            max-width: 400px;
+            color: #666;
+            font-size: 1rem;
+        }
+
+        .confirmation-email p {
+            margin-bottom: 10px;
+        }
+
+        .confirmation-email p strong {
+            color: #333;
+            font-weight: bold;
+        }
+
+        .actions {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .actions a {
+            background: linear-gradient(135deg, #5c1a1b, #d4af37);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .actions a:hover {
+            transform: translateY(-2px);
+        }
+
+        .actions a.view-orders {
+            background: #28a745;
+        }
+
+        .whats-next {
+            margin-top: 40px;
+            padding: 20px;
+            background: rgba(40, 167, 69, 0.1);
+            border-radius: 10px;
+            border-left: 4px solid #28a745;
+            text-align: left;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            color: #666;
+            line-height: 1.8;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes bounce {
+
+            0%,
+            20%,
+            50%,
+            80%,
+            100% {
+                transform: translateY(0);
+            }
+
+            40% {
+                transform: translateY(-10px);
+            }
+
+            60% {
+                transform: translateY(-5px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Order Success</h1>
+            <p class="subtitle">Thank you for your purchase!</p>
+        </div>
+
+        <div class="checkout-progress">
+            <div class="progress-step completed">
+                <i class="fas fa-shopping-cart"></i>
+                <span>Cart</span>
+            </div>
+            <div class="progress-step completed">
+                <i class="fas fa-credit-card"></i>
+                <span>Checkout</span>
+            </div>
+            <div class="progress-step completed">
+                <i class="fas fa-check-circle"></i>
+                <span>Confirmation</span>
+            </div>
+        </div>
+
+        <div id="orderSuccessContent" class="order-success">
+            <!-- Order success content will be injected here -->
+        </div>
+    </div>
+
+    <script>
+        function formatPrice(price) {
+            return new Intl.NumberFormat('en-IN', {
+                style: 'currency',
+                currency: 'INR',
+                maximumFractionDigits: 0
+            }).format(price);
+        }
+
+        function showOrderSuccess(orderId, orderData) {
+            const deliveryDate = new Date(Date.now() + 7 * 24 * 60 * 60 * 1000).toLocaleDateString('en-IN');
+
+            const container = document.getElementById('orderSuccessContent');
+            container.innerHTML = `
+                <div>
+                    <div class="icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h2>Order Placed Successfully!</h2>
+                    <div class="order-details">
+                        <p>Order ID: <strong>${orderId}</strong></p>
+                        <p>Total: <strong>${formatPrice(orderData.totals.total)}</strong></p>
+                        <p>Expected delivery: <strong>${deliveryDate}</strong></p>
+                    </div>
+                    <div class="confirmation-email">
+                        <p><i class="fas fa-envelope"></i> Confirmation email sent to:</p>
+                        <p><strong>${orderData.customer.email}</strong></p>
+                    </div>
+                    <div class="actions">
+                        <a href="index.html"><i class="fas fa-shopping-bag"></i> Continue Shopping</a>
+                        <a href="orders.html" class="view-orders"><i class="fas fa-list-alt"></i> View Orders</a>
+                    </div>
+                    <div class="whats-next">
+                        <h4><i class="fas fa-truck"></i> What's Next?</h4>
+                        <ul>
+                            <li>We'll send you tracking information once your order ships</li>
+                            <li>You can track your order status in the "My Orders" section</li>
+                            <li>Our team will contact you if we need any clarifications</li>
+                        </ul>
+                    </div>
+                </div>
+            `;
+        }
+
+        function showNotification(message, type = 'success') {
+            const notification = document.getElementById('notification');
+            if (notification) {
+                notification.textContent = message;
+                notification.className = `notification show ${type}`;
+
+                setTimeout(() => {
+                    notification.classList.remove('show');
+                }, 4000);
+            }
+        }
+
+        function debounce(func, wait) {
+            let timeout;
+            return function executedFunction(...args) {
+                const later = () => {
+                    clearTimeout(timeout);
+                    func(...args);
+                };
+                clearTimeout(timeout);
+                timeout = setTimeout(later, wait);
+            };
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const orderId = localStorage.getItem('lastOrderId');
+            const orderDataStr = localStorage.getItem('lastOrderData');
+            if (orderId && orderDataStr) {
+                const orderData = JSON.parse(orderDataStr);
+                showOrderSuccess(orderId, orderData);
+
+                // Send order confirmation emails
+                fetch('php-mailer/send-mail.php', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/x-www-form-urlencoded',
+                    },
+                    body: new URLSearchParams({
+                        orderId: orderId,
+                        orderData: orderDataStr
+                    })
+                })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.success) {
+                        console.log('Order confirmation emails sent successfully');
+                    } else {
+                        console.error('Failed to send order emails:', data.message);
+                    }
+                })
+                .catch(error => {
+                    console.error('Error sending order emails:', error);
+                });
+
+                // Clear local storage after successful order display
+                setTimeout(() => {
+                    localStorage.removeItem('cartItems');
+                    localStorage.removeItem('checkoutData');
+                    localStorage.removeItem('checkoutState');
+                    localStorage.removeItem('lastOrderId');
+                    localStorage.removeItem('lastOrderData');
+                    window.dispatchEvent(new CustomEvent('cartCleared'));
+                }, 1000); // Small delay to ensure success is shown
+            } else {
+                const progressBar = document.querySelector('.checkout-progress');
+                if (progressBar) {
+                    progressBar.style.display = 'none';
+                }
+                const container = document.getElementById('orderSuccessContent');
+                container.innerHTML = `
+                    <p>No order data available. Please return to the shop and place an order.</p>
+                    <div class="actions">
+                        <a href="index.html"><i class="fas fa-shopping-bag"></i> Continue Shopping</a>
+                    </div>
+                `;
+            }
+        });
+    </script>
+</body>
+
+</html>

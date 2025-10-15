@@ -1,0 +1,78 @@
+<!-- Navbar -->
+<nav id="navbar" class="navbar">
+  <div class="nav-left">
+    <div class="nav-logo">
+      <a href="index.html" id="logo1" class="logo"><img src="images/logo.png" alt="6 Yards by Bhoomi" /></a>
+      <a href="index.html" id="logo2" class="logo hidden"><img src="images/logo1.png" alt="6 Yards by Bhoomi" /></a>
+    </div>
+  </div>
+
+  <div class="nav-center">
+    <div class="nav-links">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="#newarrival">New Arrivals</a>
+      <a class="nav-link" href="#page3">Featured Products</a>
+      <a class="nav-link" href="pvt.html">Privacy Policy</a>
+    </div>
+  </div>
+
+  <!-- Cart Button -->
+  <div class="nav-actions">
+
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <!-- Fixed cart button - now properly links to cart.html -->
+      <a href="cart.html" class="cart-link" id="cartLink" aria-label="View Shopping Cart" title="View Cart">
+        <div class="cart-btn-content">
+          <!-- SVG cart icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512">
+            <path
+              d="M0 8C0-5.3 10.7-16 24-16l45.3 0c27.1 0 50.3 19.4 55.1 46l.4 2 399.9 0c25.1 0 44 22.9 39.3 47.6L537.6 216.6c-8 41.4-44.2 71.4-86.4 71.4l-279.8 0 5.1 28.3c2.1 11.4 12 19.7 23.6 19.7L456 336c13.3 0 24 10.7 24 24s-10.7 24-24 24l-255.9 0c-34.8 0-64.6-24.9-70.8-59.1L77.2 38.6c-.7-3.8-4-6.6-7.9-6.6L24 32C10.7 32 0 21.3 0 8zM162.6 240l288.6 0c19.2 0 35.7-13.6 39.3-32.4L514.9 80 133.5 80 162.6 240zM208 416a48 48 0 1 1 0 96 48 48 0 1 1 0-96zm224 0a48 48 0 1 1 0 96 48 48 0 1 1 0-96z" />
+          </svg>
+          <!-- Cart count indicator -->
+          <span class="cart-count" id="navCartCount">0</span>
+        </div>
+      </a>
+</nav>
+
+<!-- Drawer for mobile navigation -->
+<div id="drawer" class="drawer">
+  <div class="drawer-header">
+    <span class="drawer-title">Explore</span>
+    <span class="close-drawer" id="closeDrawer" aria-label="Close Menu">&times;</span>
+  </div>
+  <ul class="drawer-links">
+    <li><a class="drawer-link" href="index.html">Home</a></li>
+    <li><a class="drawer-link" href="#newarrival">New Arrivals</a></li>
+    <li><a class="drawer-link" href="#page3">Featured Products</a></li>
+    <li><a class="drawer-link" href="pvt.html">Privacy Policy</a></li>
+  </ul>
+  <div class="drawer-img">
+    <img src="images/logo1.png" alt="">
+  </div>
+</div>
+
+<!-- Overlay for drawer -->
+<div id="overlay" class="overlay"></div>
+
+<!-- Cart Side Bar 
+<div class="cart-sidebar" id="cartSidebar" aria-hidden="true">
+  <div class="cart-header">
+    <h2>Cart</h2>
+    <span class="close-cart" id="closeCart" aria-label="Close Cart" onclick="toggleCart()">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+        <path
+          d="M183.1 137.4C170.6 124.9 150.3 124.9 137.8 137.4C125.3 149.9 125.3 170.2 137.8 182.7L275.2 320L137.9 457.4C125.4 469.9 125.4 490.2 137.9 502.7C150.4 515.2 170.7 515.2 183.2 502.7L320.5 365.3L457.9 502.6C470.4 515.1 490.7 515.1 503.2 502.6C515.7 490.1 515.7 469.8 503.2 457.3L365.8 320L503.1 182.6C515.6 170.1 515.6 149.8 503.1 137.3C490.6 124.8 470.3 124.8 457.8 137.3L320.5 274.7L183.1 137.4z" />
+      </svg>
+    </span>
+  </div>
+  <hr>
+  <div class="cart-content">
+    <p>Your cart is empty.</p>
+  </div>
+</div> 
+-->

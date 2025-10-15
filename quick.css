@@ -1,0 +1,394 @@
+.qh-title {
+    margin: 30px 0 20px;
+    font-size: 2rem;
+    font-weight: 400;
+    color: #22201f;
+    font-family: 'Raleway', sans-serif;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.quickhit-section .carousel-container {
+    position: relative;
+    padding: 40px 0 5vw 0;
+    overflow: hidden;
+    width: 100%;
+}
+
+.carousel {
+    display: flex;
+    align-items: center;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    will-change: transform;
+    backface-visibility: hidden;
+    transform-style: preserve-3d;
+    width: 100%;
+    position: relative;
+}
+
+.qh-card {
+    flex: 0 0 25%;
+    max-width: 260px;
+    margin: 0 8px;
+    border-radius: 15px;
+    background: #fff;
+    opacity: 0.6;
+    overflow: hidden;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    flex-shrink: 0;
+}
+
+.qh-card video,
+.qh-card img {
+    width: 100%;
+    height: auto;
+    max-height: 320px;
+    object-fit: cover;
+    border-radius: 15px 15px 0 0;
+    display: none;
+    transition: opacity 0.3s ease;
+    backface-visibility: hidden;
+    transform: translateZ(0);
+}
+
+.qh-card:not(.active) img {
+    display: block;
+}
+
+.qh-card.active video {
+    display: block;
+}
+
+.qh-card .info {
+    padding: 12px 16px;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    display: none;
+    transition: all 0.3s ease;
+}
+
+.qh-card.active .info {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.qh-card .info h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    color: #222;
+    margin: 5px 0 2px 0;
+}
+
+.qh-card .info p {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #ff6a00;
+    margin: 0;
+}
+
+.qh-card.active {
+    opacity: 1;
+    z-index: 2;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.qh-card.prev,
+.qh-card.next {
+    opacity: 0.8;
+    z-index: 1;
+    margin: 0 8px;
+}
+
+/* Hover effect black + white */
+.qh-card.active:hover .info {
+    background: #000;
+    color: #fff;
+}
+
+.qh-card.active:hover .info h3,
+.qh-card.active:hover .info p {
+    color: #fff;
+}
+
+/* Arrows */
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #fff;
+    color: #333;
+    border: none;
+    cursor: pointer;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    backface-visibility: hidden;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.arrow:hover {
+    background: #e6b325;
+    color: #000000;
+    transform: translateY(-50%) scale(1.1);
+}
+
+.arrow:active {
+    transform: translateY(-50%) scale(0.95);
+}
+
+.arrow:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+.arrow.left {
+    left: 10px;
+}
+
+.arrow.right {
+    right: 10px;
+}
+
+/* Enhanced Responsive Design */
+@media (max-width: 1200px) {
+    .qh-card {
+        flex: 0 0 28%;
+        max-width: 240px;
+    }
+
+    .qh-card video,
+    .qh-card img {
+        max-height: 280px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .qh-title {
+        font-size: 5vw;
+    }
+
+    .qh-card {
+        flex: 0 0 30%;
+        max-width: 220px;
+    }
+
+    .qh-card video,
+    .qh-card img {
+        max-height: 260px;
+    }
+
+    .quickhit-section .carousel-container {
+        padding: 30px 0 4vw 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .qh-card {
+        flex: 0 0 65%;
+        max-width: 260px;
+        margin: 0 6px;
+    }
+
+    .qh-card video,
+    .qh-card img {
+        max-height: 280px;
+    }
+
+    .qh-title {
+        font-size: 1.6rem;
+        margin: 25px 0 15px;
+    }
+
+    .quickhit-section .carousel-container {
+        padding: 25px 0 6vw 0;
+    }
+
+    .arrow {
+        width: 45px;
+        height: 45px;
+        font-size: 1.4rem;
+    }
+
+    .arrow.left {
+        left: 5px;
+    }
+
+    .arrow.right {
+        right: 5px;
+    }
+}
+
+@media (max-width: 600px) {
+    .qh-card {
+        flex: 0 0 65%;
+        max-width: 220px;
+        margin: 0 4px;
+    }
+
+    .qh-card video,
+    .qh-card img {
+        max-height: 240px;
+    }
+
+    .qh-title h2 {
+        font-size: 1.5rem;
+        margin: 20px 0 12px;
+    }
+
+    .quickhit-section .carousel-container {
+        padding: 20px 0 6vw 0;
+    }
+
+    .arrow {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .qh-card {
+        flex: 0 0 90%;
+        max-width: 200px;
+        margin: 0 4px;
+    }
+
+    .qh-card video,
+    .qh-card img {
+        max-height: 220px;
+    }
+
+    .qh-title {
+        font-size: 9vw;
+        margin: 18px 0 10px;
+    }
+
+    .quickhit-section .carousel-container {
+        padding: 18px 0 2vw 0;
+    }
+
+    .arrow {
+        width: 38px;
+        height: 38px;
+        font-size: 1.1rem;
+    }
+
+    .arrow.left {
+        left: 2px;
+    }
+
+    .arrow.right {
+        right: 2px;
+    }
+}
+
+@media (max-width: 360px) {
+    .qh-card {
+        flex: 0 0 100%;
+        max-width: 180px;
+        margin: 0 3px;
+    }
+
+    .qh-card video,
+    .qh-card img {
+        max-height: 200px;
+    }
+
+    .qh-title h2 {
+        font-size: 1.3rem;
+        margin: 15px 0 8px;
+    }
+
+    .quickhit-section .carousel-container {
+        padding: 20px 0 3vw 0;
+    }
+
+    .arrow {
+        width: 35px;
+        height: 35px;
+        font-size: 1rem;
+    }
+
+    .qh-card .info {
+        padding: 10px 12px;
+    }
+
+    .qh-card .info h3 {
+        font-size: 0.9rem;
+    }
+
+    .qh-card .info p {
+        font-size: 0.85rem;
+    }
+}
+
+/* Landscape orientation adjustments */
+@media (max-height: 500px) and (orientation: landscape) {
+    .quickhit-section .carousel-container {
+        padding: 15px 0 2vw 0;
+    }
+
+    .qh-card video,
+    .qh-card img {
+        max-height: 140px;
+    }
+
+    .qh-title h2 {
+        font-size: 1.2rem;
+        margin: 10px 0 5px;
+    }
+}
+
+/* High DPI displays */
+@media (-webkit-min-device-pixel-ratio: 2),
+(min-resolution: 192dpi) {
+    .qh-card {
+        border-radius: 12px;
+    }
+
+    .qh-card video,
+    .qh-card img {
+        border-radius: 12px 12px 0 0;
+    }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+    .qh-card {
+        cursor: default;
+    }
+
+    .qh-card:hover {
+        transform: none;
+    }
+
+    .arrow:hover {
+        transform: translateY(-50%) scale(1.05);
+    }
+}
+
+/* Reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+
+    .carousel,
+    .qh-card,
+    .arrow {
+        transition: none;
+    }
+
+    .qh-card video {
+        transition: none;
+    }
+}

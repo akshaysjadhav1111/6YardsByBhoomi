@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms & Conditions - 6YardsByBhoomi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Raleway", sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to bottom, #f8f5f0);
+            color: #2e2b29;
+            line-height: 1.8;
+            overflow-x: hidden;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        .policy-header {
+            background: linear-gradient(135deg, #fffaf0, #f3e7e9, #e9d4c7);
+            color: #2e2b29;
+            text-align: center;
+            padding: 1.5rem 1.8rem;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+            animation: slideDown 1s ease;
+            position: relative;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .sub-header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            min-height: 50px;
+        }
+
+        .sub-header a {
+            position: absolute;
+            left: 1.8rem;
+            top: 50%;
+            font-size: 2rem;
+            transform: translateY(-50%);
+            color: #4a3f8f;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            z-index: 10;
+        }
+
+        .sub-header a:hover {
+            color: #3a2f7f;
+            transform: translateY(-50%) scale(1.15);
+        }
+
+        .sub-header h1 {
+            font-family: 'Futura', serif;
+            font-size: 2.5rem;
+            margin: 0;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 0 60px;
+        }
+
+        .last-revised {
+            font-size: 1.1rem;
+            font-style: italic;
+            opacity: 0.9;
+            margin-top: 0.6rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: transparent;
+        }
+
+        .section {
+            background: rgba(255, 255, 255, 0.9);
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            border-radius: 15px;
+            padding: 40px;
+            margin: 30px 0;
+            backdrop-filter: blur(10px);
+            transition: background 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+            animation: slideUp 0.6s ease-out;
+            position: relative;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .section:hover {
+            background: rgba(255, 255, 255, 1);
+            border-color: rgba(0, 0, 0, 0.2);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .section-title {
+            font-size: 2rem;
+            margin-bottom: 25px;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #b98b5f, #8b5e3c, #b98b5f);
+            transition: width 0.6s ease;
+        }
+
+        .section:hover .section-title::after {
+            width: 100%;
+        }
+
+        .content-text {
+            font-size: 1rem;
+            color: #2c2c2c;
+            margin-bottom: 15px;
+        }
+
+        .content-list {
+            margin: 20px 0;
+            padding-left: 0;
+            list-style: none;
+        }
+
+        .content-list li {
+            position: relative;
+            padding-left: 35px;
+            margin-bottom: 15px;
+            font-size: 1rem;
+            color: #2c2c2c;
+            transition: all 0.3s ease;
+        }
+
+        .content-list li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #b98b5f;
+            font-weight: bold;
+            font-size: 1.3rem;
+            transition: all 0.3s ease;
+        }
+
+        .content-list li:hover {
+            padding-left: 40px;
+            color: #000000;
+        }
+
+        .content-list li:hover::before {
+            color: #8b5e3c;
+            transform: scale(1.2);
+        }
+
+        .highlight {
+            background: rgba(0, 0, 0, 0.05);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 3px solid #000000;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                border-left-color: #000000;
+            }
+            50% {
+                border-left-color: #666666;
+            }
+        }
+
+        .important-note {
+            background: rgba(185, 139, 95, 0.1);
+            padding: 25px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border: 2px solid #b98b5f;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .important-note::before {
+            content: "⚖️";
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            font-size: 2rem;
+            opacity: 0.3;
+        }
+
+        .subsection {
+            margin: 25px 0;
+            padding-left: 20px;
+            border-left: 2px solid rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .subsection:hover {
+            border-left-color: #000000;
+            padding-left: 30px;
+        }
+
+        .subsection-title {
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin-bottom: 12px;
+            color: #000000;
+        }
+
+        .contact-section {
+            text-align: center;
+            padding: 40px 20px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            margin: 50px 0 40px 0;
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            position: relative;
+            z-index: 10;
+        }
+
+        .contact-link {
+            color: #000000;
+            text-decoration: none;
+            font-size: 1.1rem;
+            padding: 15px 30px;
+            border: 2px solid #000000;
+            border-radius: 30px;
+            display: inline-block;
+            margin: 10px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+                .contact-link::before {
+                    content: '';
+                    position: absolute;
+                    top: 50%;
+                    left: 50%;
+                    width: 0;
+                    height: 0;
+                    border-radius: 50%;
+                    background: #000000;
+                    transition: all 0.5s ease;
+                    transform: translate(-56%, -59%);
+                }
+
+        .contact-link:hover::before {
+            width: 400px;
+            height: 300px;
+        }
+
+        .contact-link:hover {
+            color: #ffffff;
+        }
+
+        .contact-link span {
+            position: relative;
+            z-index: 1;
+        }
+
+        .divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(0, 0, 0, 0.3), transparent);
+            margin: 40px 0;
+        }
+
+        .intro-section {
+            background: linear-gradient(135deg, rgba(185, 139, 95, 0.15), rgba(139, 94, 60, 0.1)) !important;
+            border: 2px solid #b98b5f !important;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .policy-header {
+                padding: 20px 15px;
+            }
+
+            .sub-header {
+                min-height: 45px;
+            }
+
+            .sub-header h1 {
+                font-size: 1.5rem;
+                padding: 0 50px;
+                line-height: 1.3;
+            }
+
+            .sub-header a {
+                font-size: 1.5rem;
+                left: 15px;
+            }
+
+            .last-revised {
+                font-size: 0.9rem;
+                margin-top: 10px;
+            }
+
+            .section {
+                padding: 25px;
+            }
+
+            .section-title {
+                font-size: 1.5rem;
+            }
+
+            .subsection-title {
+                font-size: 1.1rem;
+            }
+
+            .content-text, .content-list li {
+                font-size: 0.95rem;
+            }
+
+            .contact-section {
+                padding: 30px 20px;
+                margin: 40px 0 30px 0;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .policy-header {
+                padding: 18px 12px;
+            }
+
+            .sub-header {
+                min-height: 40px;
+            }
+
+            .sub-header h1 {
+                font-size: 1.2rem;
+                padding: 0 45px;
+                letter-spacing: 1px;
+            }
+
+            .sub-header a {
+                font-size: 1.3rem;
+                left: 10px;
+            }
+
+            .last-revised {
+                font-size: 0.85rem;
+                margin-top: 8px;
+            }
+
+            .container {
+                padding: 15px;
+            }
+
+            .section {
+                padding: 20px;
+                margin: 20px 0;
+            }
+
+            .section-title {
+                font-size: 1.3rem;
+            }
+
+            .subsection {
+                padding-left: 15px;
+            }
+
+            .subsection-title {
+                font-size: 1rem;
+            }
+
+            .content-text, .content-list li {
+                font-size: 0.9rem;
+            }
+
+            .content-list li {
+                padding-left: 30px;
+            }
+
+            .contact-link {
+                padding: 12px 25px;
+                font-size: 1rem;
+                display: block;
+                margin: 10px 0;
+            }
+
+            .contact-section {
+                padding: 25px 15px;
+                margin: 30px 0 25px 0;
+            }
+        }
+
+        @media (max-width: 360px) {
+            .policy-header {
+                padding: 15px 10px;
+            }
+
+            .sub-header {
+                min-height: 38px;
+            }
+
+            .sub-header h1 {
+                font-size: 1rem;
+                padding: 0 40px;
+                letter-spacing: 0.5px;
+            }
+
+            .sub-header a {
+                font-size: 1.2rem;
+                left: 8px;
+            }
+
+            .last-revised {
+                font-size: 0.8rem;
+                margin-top: 6px;
+            }
+
+            .section {
+                padding: 15px;
+                margin: 15px 0;
+            }
+
+            .section-title {
+                font-size: 1.2rem;
+            }
+
+            .subsection-title {
+                font-size: 0.95rem;
+            }
+
+            .content-text, .content-list li {
+                font-size: 0.85rem;
+            }
+
+            .highlight,
+            .important-note {
+                padding: 15px;
+                font-size: 0.85rem;
+            }
+
+            .contact-link {
+                padding: 10px 20px;
+                font-size: 0.9rem;
+            }
+
+            .contact-section {
+                padding: 20px 12px;
+                margin: 25px 0 20px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header with Home Button -->
+    <header class="policy-header">
+        <div class="sub-header">
+            <a href="index.html" title="Home"><i class="fa fa-home"></i></a>
+            <h1>Terms & Conditions</h1>
+        </div>
+        <p class="last-revised">Last Revised: September 1, 2025</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Introduction Section -->
+        <div class="section intro-section">
+            <h2 class="section-title">Introduction</h2>
+            <p class="content-text">
+                Welcome to <strong>SixYardsByBhoomi</strong>. By accessing or purchasing through our website,
+                you agree to abide by the following terms and conditions.
+            </p>
+            <div class="important-note">
+                <p class="content-text">
+                    <strong>Please read these terms carefully.</strong> Your continued use of our website and services constitutes acceptance of these terms.
+                </p>
+            </div>
+        </div>
+
+        <!-- Use of Website -->
+        <div class="section">
+            <h2 class="section-title">Use of Website</h2>
+            <p class="content-text">By using our website, you agree to the following guidelines:</p>
+            <ul class="content-list">
+                <li>You agree not to misuse our platform or interfere with its operation</li>
+                <li>Content and images are the intellectual property of SixYardsByBhoomi</li>
+                <li>Unauthorized reproduction or resale of products is prohibited</li>
+                <li>You must provide accurate information during registration and checkout</li>
+                <li>You are responsible for maintaining the confidentiality of your account</li>
+            </ul>
+            <div class="highlight">
+                <p class="content-text">
+                    <strong>Important:</strong> Any violation of these terms may result in immediate termination of your access to our website and services.
+                </p>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- Orders & Payments -->
+        <div class="section">
+            <h2 class="section-title">Orders & Payments</h2>
+            
+            <div class="subsection">
+                <h3 class="subsection-title">Order Processing</h3>
+                <ul class="content-list">
+                    <li>All orders are subject to availability and confirmation</li>
+                    <li>We reserve the right to cancel or refuse orders at our discretion</li>
+                    <li>Order confirmation will be sent via email once payment is verified</li>
+                </ul>
+            </div>
+
+            <div class="subsection">
+                <h3 class="subsection-title">Payment Terms</h3>
+                <ul class="content-list">
+                    <li>Payments must be made securely through trusted gateways</li>
+                    <li>All prices are listed in Indian Rupees (INR)</li>
+                    <li>We accept credit cards, debit cards, UPI, and net banking</li>
+                    <li>Payment must be received before order processing begins</li>
+                </ul>
+            </div>
+
+            <div class="important-note">
+                <p class="content-text">
+                    <strong>Note:</strong> In case of payment failure or discrepancies, please contact us immediately at info@sixyardsbybhoomi.com
+                </p>
+            </div>
+        </div>
+
+        <!-- Product Information -->
+        <div class="section">
+            <h2 class="section-title">Product Information & Accuracy</h2>
+            <p class="content-text">
+                We strive to provide accurate product descriptions, images, and pricing. However:
+            </p>
+            <ul class="content-list">
+                <li>Colors may vary slightly due to screen settings and photography lighting</li>
+                <li>Product specifications are subject to minor variations</li>
+                <li>We reserve the right to correct any errors in pricing or descriptions</li>
+                <li>Stock availability is updated regularly but not guaranteed until order confirmation</li>
+            </ul>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- Liability -->
+        <div class="section">
+            <h2 class="section-title">Liability & Limitations</h2>
+            <div class="highlight">
+                <p class="content-text">
+                    We are not responsible for delays, damages, or losses beyond our control
+                    such as courier delays or unforeseen events.
+                </p>
+            </div>
+            <p class="content-text">Our liability is limited to:</p>
+            <ul class="content-list">
+                <li>Direct damages related to product quality issues</li>
+                <li>Refunds or replacements as per our return policy</li>
+                <li>We are not liable for indirect, incidental, or consequential damages</li>
+                <li>Maximum liability is limited to the order value</li>
+            </ul>
+        </div>
+
+        <!-- Intellectual Property -->
+        <div class="section">
+            <h2 class="section-title">Intellectual Property Rights</h2>
+            <p class="content-text">
+                All content on this website, including but not limited to:
+            </p>
+            <ul class="content-list">
+                <li>Product images, descriptions, and designs</li>
+                <li>Brand logos, trademarks, and graphics</li>
+                <li>Website layout, structure, and code</li>
+                <li>Written content and marketing materials</li>
+            </ul>
+            <p class="content-text">
+                These are the exclusive property of <strong>SixYardsByBhoomi</strong> and are protected by intellectual property laws.
+            </p>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- Governing Law -->
+        <div class="section">
+            <h2 class="section-title">Governing Law & Jurisdiction</h2>
+            <div class="important-note">
+                <p class="content-text">
+                    These terms are governed by the laws of India. Any disputes will be subject
+                    to Mumbai jurisdiction.
+                </p>
+            </div>
+            <p class="content-text">
+                By using our services, you agree that any legal action or dispute will be resolved in the courts of Mumbai, India, and you consent to the exclusive jurisdiction of such courts.
+            </p>
+        </div>
+
+        <!-- Modifications -->
+        <div class="section">
+            <h2 class="section-title">Modifications to Terms</h2>
+            <p class="content-text">
+                We reserve the right to update or modify these Terms & Conditions at any time without prior notice. Changes will be effective immediately upon posting on this page.
+            </p>
+            <div class="highlight">
+                <p class="content-text">
+                    <strong>Your Responsibility:</strong> It is your responsibility to review these terms periodically. Continued use of our website after changes constitutes acceptance of the modified terms.
+                </p>
+            </div>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="contact-section">
+            <h3 class="section-title">Questions About Our Terms?</h3>
+            <p class="content-text" style="margin-bottom: 20px;">
+                For any queries about our Terms & Conditions, please reach out to us:
+            </p>
+            <a href="mailto:info@sixyardsbybhoomi.com" class="contact-link">
+                <span>📧 info@sixyardsbybhoomi.com</span>
+            </a>
+            <a href="tel:+919876543210" class="contact-link">
+                <span>📞 +91 98765 43210</span>
+            </a>
+            <p class="content-text" style="margin-top: 20px;">
+                We are here to clarify any doubts and ensure a smooth shopping experience.
+            </p>
+        </div>
+
+    </div>
+
+    <div id="footer-container"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script>
+        fetch('footer.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('footer-container').innerHTML = data;
+            });
+    </script>
+    <script src="script.js"></script>
+    <script>
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.section, .contact-section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(30px)';
+            section.style.transition = 'all 0.6s ease-out';
+            observer.observe(section);
+        });
+    </script>
+</body>
+
+</html>

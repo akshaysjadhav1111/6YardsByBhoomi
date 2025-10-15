@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shipping & Return Policy - 6YardsByBhoomi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Raleway", sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to bottom, #f8f5f0);
+            color: #2e2b29;
+            line-height: 1.8;
+            overflow-x: hidden;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        .policy-header {
+            background: linear-gradient(135deg, #fffaf0, #f3e7e9, #e9d4c7);
+            color: #2e2b29;
+            text-align: center;
+            padding: 1.5rem 1.8rem;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+            animation: slideDown 1s ease;
+            position: relative;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .sub-header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            min-height: 50px;
+        }
+
+        .sub-header a {
+            position: absolute;
+            left: 1.8rem;
+            top: 50%;
+            font-size: 2rem;
+            transform: translateY(-50%);
+            color: #4a3f8f;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            z-index: 10;
+        }
+
+        .sub-header a:hover {
+            color: #3a2f7f;
+            transform: translateY(-50%) scale(1.15);
+        }
+
+        .sub-header h1 {
+            font-family: 'Futura', serif;
+            font-size: 2.5rem;
+            margin: 0;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 0 60px;
+        }
+
+        .last-revised {
+            font-size: 1.1rem;
+            font-style: italic;
+            opacity: 0.9;
+            margin-top: 0.6rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: transparent;
+        }
+
+        .header {
+            text-align: center;
+            padding: 40px 20px 30px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 200%;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #000000, transparent);
+            animation: shimmer 3s infinite;
+        }
+
+        @keyframes shimmer {
+            0% {
+                left: -100%;
+            }
+
+            100% {
+                left: 100%;
+            }
+        }
+
+        .brand-name {
+            font-size: 2.5rem;
+            font-weight: bold;
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+            background: linear-gradient(90deg, #000000, #444444, #000000);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: gradientMove 3s linear infinite;
+        }
+
+        @keyframes gradientMove {
+            0% {
+                background-position: 0% center;
+            }
+
+            100% {
+                background-position: 200% center;
+            }
+        }
+
+        .subtitle {
+            font-size: 0.9rem;
+            color: #666666;
+            letter-spacing: 1px;
+            font-style: italic;
+            animation: fadeIn 1s ease-in;
+        }
+
+        .section {
+            background: rgba(255, 255, 255, 0.9);
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            border-radius: 15px;
+            padding: 40px;
+            margin: 30px 0;
+            backdrop-filter: blur(10px);
+            transition: background 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+            animation: slideUp 0.6s ease-out;
+            position: relative;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .section:hover {
+            background: rgba(255, 255, 255, 1);
+            border-color: rgba(0, 0, 0, 0.2);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .section-title {
+            font-size: 2rem;
+            margin-bottom: 25px;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #b98b5f, #8b5e3c, #b98b5f);
+            transition: width 0.6s ease;
+        }
+
+        .section:hover .section-title::after {
+            width: 100%;
+        }
+
+        .subsection {
+            margin: 25px 0;
+            padding-left: 20px;
+            border-left: 2px solid rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .subsection:hover {
+            border-left-color: #000000;
+            padding-left: 30px;
+        }
+
+        .subsection-title {
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin-bottom: 12px;
+            color: #000000;
+        }
+
+        .content-text {
+            font-size: 1rem;
+            color: #2c2c2c;
+            margin-bottom: 15px;
+        }
+
+        .highlight {
+            background: rgba(0, 0, 0, 0.05);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 3px solid #000000;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                border-left-color: #000000;
+            }
+            50% {
+                border-left-color: #666666;
+            }
+        }
+
+        .important-note {
+            background: rgba(0, 0, 0, 0.08);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            font-weight: bold;
+            border: 1px solid rgba(0, 0, 0, 0.3);
+        }
+
+        .contact-section {
+            text-align: center;
+            padding: 40px 20px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            margin: 50px 0 40px 0;
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            position: relative;
+            z-index: 10;
+        }
+
+        .contact-link {
+            color: #000000;
+            text-decoration: none;
+            font-size: 1.1rem;
+            padding: 15px 30px;
+            border: 2px solid #000000;
+            border-radius: 30px;
+            display: inline-block;
+            margin: 10px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-link::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: #000000;
+            transition: all 0.5s ease;
+            transform: translate(-50%, -50%);
+        }
+
+        .contact-link:hover::before {
+            width: 400px;
+            height: 300px;
+        }
+
+        .contact-link:hover {
+            color: #ffffff;
+        }
+
+        .contact-link span {
+            position: relative;
+            z-index: 1;
+        }
+
+        .divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(0, 0, 0, 0.3), transparent);
+            margin: 40px 0;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .policy-header {
+                padding: 20px 15px;
+            }
+
+            .sub-header {
+                min-height: 45px;
+            }
+
+            .sub-header h1 {
+                font-size: 1.4rem;
+                padding: 0 50px;
+                line-height: 1.3;
+            }
+
+            .sub-header a {
+                font-size: 1.5rem;
+                left: 15px;
+            }
+
+            .last-revised {
+                font-size: 0.9rem;
+                margin-top: 10px;
+            }
+
+            .brand-name {
+                font-size: 2rem;
+            }
+
+            .section {
+                padding: 25px;
+            }
+
+            .section-title {
+                font-size: 1.5rem;
+            }
+
+            .subsection-title {
+                font-size: 1.1rem;
+            }
+
+            .content-text {
+                font-size: 0.95rem;
+            }
+
+            .contact-section {
+                padding: 30px 20px;
+                margin: 40px 0 30px 0;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .policy-header {
+                padding: 18px 12px;
+            }
+
+            .sub-header {
+                min-height: 40px;
+            }
+
+            .sub-header h1 {
+                font-size: 1.1rem;
+                padding: 0 45px;
+                letter-spacing: 1px;
+            }
+
+            .sub-header a {
+                font-size: 1.3rem;
+                left: 10px;
+            }
+
+            .last-revised {
+                font-size: 0.85rem;
+                margin-top: 8px;
+            }
+
+            .container {
+                padding: 15px;
+            }
+
+            .header {
+                padding: 30px 15px 25px;
+            }
+
+            .brand-name {
+                font-size: 1.6rem;
+                letter-spacing: 2px;
+            }
+
+            .subtitle {
+                font-size: 0.85rem;
+            }
+
+            .section {
+                padding: 20px;
+                margin: 20px 0;
+            }
+
+            .section-title {
+                font-size: 1.3rem;
+            }
+
+            .subsection {
+                padding-left: 15px;
+            }
+
+            .subsection-title {
+                font-size: 1rem;
+            }
+
+            .content-text {
+                font-size: 0.9rem;
+            }
+
+            .contact-link {
+                padding: 12px 25px;
+                font-size: 1rem;
+                display: block;
+                margin: 10px 0;
+            }
+
+            .contact-section {
+                padding: 25px 15px;
+                margin: 30px 0 25px 0;
+            }
+        }
+
+        @media (max-width: 360px) {
+            .policy-header {
+                padding: 15px 10px;
+            }
+
+            .sub-header {
+                min-height: 38px;
+            }
+
+            .sub-header h1 {
+                font-size: 0.95rem;
+                padding: 0 40px;
+                letter-spacing: 0.5px;
+            }
+
+            .sub-header a {
+                font-size: 1.2rem;
+                left: 8px;
+            }
+
+            .last-revised {
+                font-size: 0.8rem;
+                margin-top: 6px;
+            }
+
+            .brand-name {
+                font-size: 1.4rem;
+                letter-spacing: 1px;
+            }
+
+            .subtitle {
+                font-size: 0.8rem;
+                letter-spacing: 1px;
+            }
+
+            .section {
+                padding: 15px;
+                margin: 15px 0;
+            }
+
+            .section-title {
+                font-size: 1.2rem;
+            }
+
+            .subsection-title {
+                font-size: 0.95rem;
+            }
+
+            .content-text {
+                font-size: 0.85rem;
+            }
+
+            .highlight,
+            .important-note {
+                padding: 15px;
+                font-size: 0.85rem;
+            }
+
+            .contact-link {
+                padding: 10px 20px;
+                font-size: 0.9rem;
+            }
+
+            .contact-section {
+                padding: 20px 12px;
+                margin: 25px 0 20px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header with Home Button -->
+    <header class="policy-header">
+        <div class="sub-header">
+            <a href="index.html" title="Home"><i class="fa fa-home"></i></a>
+            <h1>Shipping & Return Policy</h1>
+        </div>
+        <p class="last-revised">Last Revised: October 14, 2025</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Shipping Policy Section -->
+        <div class="section">
+            <h2 class="section-title">Shipping Policy</h2>
+            <p class="content-text">Thank you for shopping at 6YardsByBhoomi! We are excited to deliver your beautiful
+                Indian fashion finds to you. This policy outlines the shipping timelines you can expect when placing an
+                order with us.</p>
+
+            <div class="subsection">
+                <h3 class="subsection-title">Shipping Costs</h3>
+                <p class="content-text">We provide free shipping all over India and for any international orders charges
+                    applicable.</p>
+            </div>
+
+            <div class="subsection">
+                <h3 class="subsection-title">Delivery Timelines</h3>
+                <p class="content-text">The shipping duration will vary for each product and you can find the estimated
+                    delivery time for every product in the description.</p>
+            </div>
+
+            <div class="highlight">
+                <h3 class="subsection-title">Domestic Shipping</h3>
+                <p class="content-text">Once your order is placed and payment is confirmed, customers will receive
+                    within 15 to 20 business days according to the availability.</p>
+            </div>
+
+            <div class="highlight">
+                <h3 class="subsection-title">International Shipping</h3>
+                <p class="content-text">Once your order is placed and payment is confirmed, customers will receive
+                    within 20 to 25 business days according to the availability.</p>
+            </div>
+
+            <div class="subsection">
+                <p class="content-text"><strong>Please note:</strong> These are estimated timelines and may be subject
+                    to unforeseen delays due to factors beyond our control, such as occasional service disruptions by
+                    courier services. There may be delay for few products which have huge demand due to unexpected reach
+                    on social media pages. In such cases, customers will be informed if any production delays occur and
+                    no order cancellations will be done since they are made on order.</p>
+            </div>
+
+            <div class="subsection">
+                <h3 class="subsection-title">Tracking Your Order</h3>
+                <p class="content-text">You will receive a shipment confirmation email with a tracking number once your
+                    order is shipped. You can track your order's progress using the provided tracking number.</p>
+                <p class="content-text">We recommend customers or anyone authorized by the customer to be available at
+                    the destination address mentioned to receive your parcel in the courier service timings (ideally 9am
+                    to 7pm IST). In-case of receiver unavailability, the courier executive would attempt to call you. If
+                    the calls as well go unattended or unreachable, the parcel would left at the nearest hub. You can
+                    pick it up yourself from the nearest hub.</p>
+            </div>
+
+            <div class="important-note">
+                <p class="content-text">If courier returns, shipping charges of 100 rupees will be deducted if customer
+                    wants to cancel the order.</p>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- Return & Exchange Policy Section -->
+        <div class="section">
+            <h2 class="section-title">Return & Exchange Policy</h2>
+            <p class="content-text">Thank you for shopping at 6YardsByBhoomi! We understand that sometimes things don't
+                go as planned. If you are unhappy with your order, we are here to help. This policy outlines the
+                conditions under which you can return or exchange an item.</p>
+
+            <div class="subsection">
+                <h3 class="subsection-title">Return & Exchange Conditions</h3>
+                <p class="content-text">Please note, for customisations, we do not accept returns if the size ordered by
+                    the customer is incorrect. To understand your perfect size please refer to our size guide. One inch
+                    difference will always there since these are not made according to individual measurements. So
+                    suggest you to take large size if not sure about the measurements for alterations.</p>
+            </div>
+
+            <div class="highlight">
+                <h3 class="subsection-title">Damaged Items / Wrong Items</h3>
+                <p class="content-text">While opening the package, please make an unpacking video of the received
+                    parcel. Record the package from every angle and show the sealed packet on camera along with the
+                    printed shipment label. Record the unpacking of the product and check it thoroughly. If a defect is
+                    noted, please record the same clearly on a camera. Ensure that the video shot is uncut and shot
+                    continuously without any editing.</p>
+            </div>
+
+            <div class="subsection">
+                <h3 class="subsection-title">Return Process</h3>
+
+                <div class="subsection">
+                    <p class="content-text"><strong>Contact Us:</strong> To initiate a return or exchange, please
+                        contact us within 2 days of delivery through our WhatsApp number (9030022724) for quick
+                        resolution.</p>
+                </div>
+
+                <div class="subsection">
+                    <p class="content-text"><strong>Request Approval:</strong> In your message, please specify the
+                        reason for your return/exchange and include your order number and unpacking video. We will
+                        review your request and respond within 2 business days.</p>
+                </div>
+
+                <div class="subsection">
+                    <p class="content-text"><strong>Return Shipping:</strong> If your return is approved, customer needs
+                        to courier back the product. You are responsible for the cost of return shipping unless the
+                        return is due to damaged or incorrect items sent by us.</p>
+                </div>
+
+                <div class="subsection">
+                    <p class="content-text"><strong>Return Shipment:</strong> Please securely pack the item(s) in its
+                        original packaging and ship it back to the address provided by our team and use India Post
+                        courier service only for shipment. A courier charge of maximum Rs.100 will be paid to the
+                        customer.</p>
+                </div>
+
+                <div class="subsection">
+                    <p class="content-text"><strong>Processing:</strong> Upon receiving your returned item, we will
+                        inspect it to ensure it meets the return/exchange criteria.</p>
+                </div>
+
+                <div class="subsection">
+                    <p class="content-text"><strong>Refund/Exchange:</strong> If your return is approved, we will ship
+                        the replacement item to you once the return is processed within 5 business days. If the product
+                        was not available will initiate refund in 2 working days.</p>
+                </div>
+            </div>
+
+            <div class="important-note">
+                <h3 class="subsection-title">Important Notes</h3>
+                <p class="content-text">• We reserve the right to deny return or exchange requests that do not comply
+                    with our return policy.</p>
+                <p class="content-text">• You are responsible for ensuring the safe return of the item(s) to us. We
+                    recommend using a trackable shipping service.</p>
+                <p class="content-text">• We appreciate your understanding!</p>
+            </div>
+
+            <div class="subsection">
+                <p class="content-text">We understand that in some cases, you may not like the product you have received
+                    or feel that the product is different from what was shown. There might be several reasons for that.
+                    However, we have a strict <strong>'NO RETURN'</strong> policy in such cases.</p>
+                <p class="content-text">We hope that people who buy products with beads and sequences understand that it
+                    has a tendency to come off. Even with good handling and shipping, this cannot be avoided and no
+                    returns can be accepted in such cases.</p>
+            </div>
+
+            <div class="important-note">
+                <p class="content-text">• International Payments made are non refundable in any cases. Please order
+                    mindfully.</p>
+                <p class="content-text">• NO RETURNS/REFUND/EXCHANGE ON SALE ITEMS.</p>
+            </div>
+        </div>
+
+        <div class="contact-section">
+            <h3 class="section-title">Need Help?</h3>
+            <p class="content-text" style="margin-bottom: 20px;">If you have any questions regarding our policies,
+                please don't hesitate to contact us.</p>
+            <a href="tel:9030022724" class="contact-link"><span>📞 WhatsApp: 9030022724</span></a>
+            <p class="content-text" style="margin-top: 20px;">We are here to help you have a positive shopping
+                experience at 6YardsByBhoomi.</p>
+        </div>
+
+    </div>
+
+    <div id="footer-container"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script>
+        fetch('footer.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('footer-container').innerHTML = data;
+            });
+    </script>
+    <script src="script.js"></script>
+    <script>
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.section, .contact-section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(30px)';
+            section.style.transition = 'all 0.6s ease-out';
+            observer.observe(section);
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="card.css">
+    <link rel="stylesheet" href="quick.css">
+    <title>6 Yards by Bhoomi</title>
+</head>
+
+<body>
+    <section class="marquee" id="marquee">
+        <div class="marquee__track"></div>
+        <button class="close-btn">&times;</button>
+    </section>
+
+    <!-- Hero Section -->
+
+    <section class="hero-section">
+        <div id="navbar-container"></div>
+        <h4 class="hero-title" id="heroTitle">6 Yards by Bhoomi</h4>
+    </section>
+
+    <!-- Video Section -->
+
+    <section class="video-section" id="videoSection">
+        <div class="video-container vc1">
+            <video autoplay muted loop playsinline>
+                <source src="media/vid1.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="video-container vc2">
+            <video autoplay muted loop playsinline>
+                <source src="media/vid2.mp4" type="video/mp4">
+            </video>
+        </div>
+    </section>
+
+    <!-- Card- Now with off-white background -->
+
+    <section class="cards-section">
+
+        <div class="card" style="background-image: url('images/sample/n10.jpg');">
+            <h4 class="card-title"><a href="#newarrival">New Arrivals</a></h4>
+        </div>
+
+        <div class="card" style="background-image: url('images/sample/n1.jpg');">
+            <h4 class="card-title"><a href="#page3">Featured Products</a></h4>
+        </div>
+
+        <div class="card" style="background-image: url('images/sample/n12.jpg');">
+            <h4 class="card-title"><a href="#hits">Quick hits</a></h4>
+        </div>
+    </section>
+
+
+
+    <!-- New Arrival Section - Now with off-white background -->
+    <section id="newarrival">
+        <!-- Section Title -->
+        <div id="naheader">
+            <h2 class="section-title">New Arrivals</h2>
+        </div>
+        <!-- Divider -->
+        <div class="divider"></div>
+
+        <!-- Carousel Container -->
+        <div class="carousel-wrapper">
+            <!-- Navigation Buttons -->
+            <button class="nav-button prev" id="naPrevBtn" aria-label="Previous products">‹</button>
+            <button class="nav-button next" id="naNextBtn" aria-label="Next products">›</button>
+
+            <!-- Products -->
+            <div class="items" id="itemsContainer">
+                <!-- Product Item 1 -->
+                <div class="item">
+                    <div class="img-wrapper">
+                        <img src="images/sample/n1.jpg" alt="New Product 1" class="active" loading="lazy"
+                            decoding="async" onclick="goToProductDetail('na1')" style="cursor: pointer;" />
+                        <img src="images/sample/n2.jpg" alt="New Product 1 alternate" class="hidden" loading="lazy"
+                            decoding="async" />
+                        <button class="toggle-button" type="button" aria-label="Toggle product image">
+                            <svg class="chev" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="info-overlay">
+                            <div class="item-name">Modern Casual</div>
+                            <div class="item-desc">Fresh design for everyday comfort.</div>
+                            <div class="item-price">₹2999</div>
+                            <button class="add-cart" data-product-id="na1" data-product-name="Modern Casual"
+                                data-product-price="2999" data-product-image="images/sample/n1.jpg">Add
+                                to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Item 2 -->
+                <div class="item">
+                    <div class="img-wrapper">
+                        <img src="images/sample/n4.jpg" alt="New Product 2" class="active" loading="lazy"
+                            decoding="async" onclick="goToProductDetail('na2')" style="cursor: pointer;" />
+                        <img src="images/sample/n3.jpg" alt="New Product 2 alternate" class="hidden" loading="lazy"
+                            decoding="async" />
+                        <button class="toggle-button" type="button" aria-label="Toggle product image">
+                            <svg class="chev" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="info-overlay">
+                            <div class="item-name">Trendy Style</div>
+                            <div class="item-desc">Latest fashion trends.</div>
+                            <div class="item-price">₹4499</div>
+                            <button class="add-cart" data-product-id="na2" data-product-name="Trendy Style"
+                                data-product-price="4499" data-product-image="images/sample/n4.jpg">Add
+                                to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Item 3 -->
+                <div class="item">
+                    <div class="img-wrapper">
+                        <img src="images/sample/n21.jpg" alt="New Product 3" class="active" loading="lazy"
+                            decoding="async" onclick="goToProductDetail('na3')" style="cursor: pointer;" />
+                        <img src="images/sample/n6.jpg" alt="New Product 3 alternate" class="hidden" loading="lazy"
+                            decoding="async" />
+                        <button class="toggle-button" type="button" aria-label="Toggle product image">
+                            <svg class="chev" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="info-overlay">
+                            <div class="item-name">Contemporary</div>
+                            <div class="item-desc">Modern meets classic design.</div>
+                            <div class="item-price">₹5999</div>
+                            <button class="add-cart" data-product-id="na3" data-product-name="Contemporary"
+                                data-product-price="5999" data-product-image="images/sample/n21.jpg">Add
+                                to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Item 4 -->
+                <div class="item">
+                    <div class="img-wrapper">
+                        <img src="images/sample/n22.jpg" alt="New Product 4" class="active" loading="lazy"
+                            decoding="async" onclick="goToProductDetail('na4')" style="cursor: pointer;" />
+                        <img src="images/sample/n8.jpg" alt="New Product 4 alternate" class="hidden" loading="lazy"
+                            decoding="async" />
+                        <button class="toggle-button" type="button" aria-label="Toggle product image">
+                            <svg class="chev" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="info-overlay">
+                            <div class="item-name">Fresh Look</div>
+                            <div class="item-desc">New season, new style.</div>
+                            <div class="item-price">₹7499</div>
+                            <button class="add-cart" data-product-id="na4" data-product-name="Fresh Look"
+                                data-product-price="7499" data-product-image="images/sample/n22.jpg">Add
+                                to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Item 5 -->
+                <div class="item">
+                    <div class="img-wrapper">
+                        <img src="images/sample/n16.jpg" alt="New Product 5" class="active" loading="lazy"
+                            decoding="async" onclick="goToProductDetail('na5')" style="cursor: pointer;" />
+                        <img src="images/sample/n15.jpg" alt="New Product 5 alternate" class="hidden" loading="lazy"
+                            decoding="async" />
+                        <button class="toggle-button" type="button" aria-label="Toggle product image">
+                            <svg class="chev" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="info-overlay">
+                            <div class="item-name">Golden Era</div>
+                            <div class="item-desc">Timeless elegance redefined.</div>
+                            <div class="item-price">₹11299</div>
+                            <button class="add-cart" data-product-id="na5" data-product-name="Golden Era"
+                                data-product-price="11299" data-product-image="images/sample/n16.jpg">Add
+                                to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Item 6 -->
+                <div class="item">
+                    <div class="img-wrapper">
+                        <img src="images/sample/n15.jpg" alt="New Product 6" class="active" loading="lazy"
+                            decoding="async" onclick="goToProductDetail('na6')" style="cursor: pointer;" />
+                        <img src="images/sample/n17.jpg" alt="New Product 6 alternate" class="hidden" loading="lazy"
+                            decoding="async" />
+                        <button class="toggle-button" type="button" aria-label="Toggle product image">
+                            <svg class="chev" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="info-overlay">
+                            <div class="item-name">Purple Reign</div>
+                            <div class="item-desc">Bold and beautiful.</div>
+                            <div class="item-price">₹5199</div>
+                            <button class="add-cart" data-product-id="na6" data-product-name="Purple Reign"
+                                data-product-price="5199" data-product-image="images/sample/n15.jpg">Add
+                                to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section id="page3">
+        <!-- Section Title -->
+        <div id="p3header">
+            <h2 class="section-title">Featured Products</h2>
+        </div>
+        <!-- Divider -->
+        <div class="divider"></div>
+
+        <!-- Carousel Container -->
+        <div class="carousel-container">
+            <!-- Navigation Buttons -->
+            <button class="nav-btn prev" id="prevBtn" aria-label="Previous products">‹</button>
+            <button class="nav-btn next" id="nextBtn" aria-label="Next products">›</button>
+
+            <!-- Products -->
+            <div class="products" id="productsContainer">
+                <!-- Product Item 1 -->
+                <div class="elem">
+                    <div class="image-wrapper">
+                        <img src="images/sample/n15.jpg" alt="Product 1" class="active" loading="lazy"
+                            decoding="async" onclick="goToProductDetail('bs1')" style="cursor: pointer;" />
+                        <img src="images/sample/n16.jpg" alt="Product 1 alternate" class="hidden" loading="lazy"
+                            decoding="async" />
+                        <button class="toggle-btn" type="button" aria-label="Toggle product image">
+                            <svg class="chev" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="info-mask">
+                            <div class="product-name">Elegant Saree</div>
+                            <div class="product-desc">Elegant design, crafted with care.</div>
+                            <div class="product-price">₹3799</div>
+                            <button class="cart-btn" data-product-id="bs1" data-product-name="Elegant Saree"
+                                data-product-price="3799" data-product-image="images/sample/n15.jpg">Add
+                                to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Item 2 -->
+                <div class="elem">
+                    <div class="image-wrapper">
+                        <img src="images/sample/n4.jpg" alt="Product 2" class="active" loading="lazy"
+                            decoding="async" onclick="goToProductDetail('bs2')" style="cursor: pointer;" />
+                        <img src="images/sample/n1.jpg" alt="Product 2 alternate" class="hidden" loading="lazy"
+                            decoding="async" />
+                        <button class="toggle-btn" type="button" aria-label="Toggle product image">
+                            <svg class="chev" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="info-mask">
+                            <div class="product-name">Classic Kurta</div>
+                            <div class="product-desc">Minimal, timeless, perfect fit.</div>
+                            <div class="product-price">₹5299</div>
+                            <button class="cart-btn" data-product-id="bs2" data-product-name="Classic Kurta"
+                                data-product-price="5299" data-product-image="images/sample/n4.jpg">Add
+                                to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Item 3 -->
+                <div class="elem">
+                    <div class="image-wrapper">
+                        <img src="images/sample/n19.jpg" alt="Product 3" class="active" loading="lazy"
+                            decoding="async" onclick="goToProductDetail('bs3')" style="cursor: pointer;" />
+                        <img src="images/sample/n19.jpg" alt="Product 3 alternate" class="hidden" loading="lazy"
+                            decoding="async" />
+                        <button class="toggle-btn" type="button" aria-label="Toggle product image">
+                            <svg class="chev" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="info-mask">
+                            <div class="product-name">Premium Sherwani</div>
+                            <div class="product-desc">Crafted for comfort & durability.</div>
+                            <div class="product-price">₹6799</div>
+                            <button class="cart-btn" data-product-id="bs3" data-product-name="Premium Sherwani"
+                                data-product-price="6799" data-product-image="images/sample/n19.jpg">Add
+                                to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- More products for Best Selling section -->
+                <div class="elem">
+                    <div class="image-wrapper">
+                        <img src="images/sample/n18.jpg" alt="Product 4" class="active" loading="lazy"
+                            decoding="async" onclick="goToProductDetail('bs4')" style="cursor: pointer;" />
+                        <img src="images/sample/n20.jpg" alt="Product 4 alternate" class="hidden" loading="lazy"
+                            decoding="async" />
+                        <button class="toggle-btn" type="button" aria-label="Toggle product image">
+                            <svg class="chev" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="info-mask">
+                            <div class="product-name">Festive Collection</div>
+                            <div class="product-desc">Perfect for special occasions.</div>
+                            <div class="product-price">₹9799</div>
+                            <button class="cart-btn" data-product-id="bs4" data-product-name="Festive Collection"
+                                data-product-price="9799" data-product-image="images/sample/n18.jpg">Add
+                                to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="elem">
+                    <div class="image-wrapper">
+                        <img src="images/sample/n21.jpg" alt="Product 5" class="active" loading="lazy"
+                            decoding="async" onclick="goToProductDetail('bs5')" style="cursor: pointer;" />
+                        <img src="images/sample/n22.jpg" alt="Product 5 alternate" class="hidden" loading="lazy"
+                            decoding="async" />
+                        <button class="toggle-btn" type="button" aria-label="Toggle product image">
+                            <svg class="chev" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="info-mask">
+                            <div class="product-name">Royal Edition</div>
+                            <div class="product-desc">Luxury meets tradition.</div>
+                            <div class="product-price">₹15099</div>
+                            <button class="cart-btn" data-product-id="bs5" data-product-name="Royal Edition"
+                                data-product-price="15099" data-product-image="images/sample/n21.jpg">Add
+                                to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick hits for Best Selling section -->
+
+    <section id="hits" class="quickhit-section">
+        <h2 class="qh-title">✨ Quick Hits ✨</h2>
+        <div class="carousel-container">
+            <button class="arrow left">&#10094;</button>
+            <div class="carousel" id="carousel">
+
+                <div class="qh-card" onclick="goToProductDetail('qh1')" style="cursor: pointer;">
+                    <video autoplay muted loop playsinline>
+                        <source src="media/vid2.mp4" type="video/mp4">
+                    </video>
+                    <img src="images/sample/n16.jpg" alt="Thumbnail">
+                    <div class="info">
+                        <h3>Gulabi Sadi</h3>
+                        <p>₹2200</p>
+                    </div>
+                </div>
+
+                <div class="qh-card" onclick="goToProductDetail('qh2')" style="cursor: pointer;">
+                    <video autoplay muted loop playsinline>
+                        <source src="media/vid2.mp4" type="video/mp4">
+                    </video>
+                    <img src="images/sample/n17.jpg" alt="Thumbnail">
+                    <div class="info">
+                        <h3>Neela Sadi</h3>
+                        <p>₹2500</p>
+                    </div>
+                </div>
+
+                <div class="qh-card" onclick="goToProductDetail('qh3')" style="cursor: pointer;">
+                    <video autoplay muted loop playsinline>
+                        <source src="media/vid1.mp4" type="video/mp4">
+                    </video>
+                    <img src="images/sample/n13.jpg" alt="Thumbnail">
+                    <div class="info">
+                        <h3>Kanchan Sadi</h3>
+                        <p>₹1200</p>
+                    </div>
+                </div>
+
+                <div class="qh-card" onclick="goToProductDetail('qh4')" style="cursor: pointer;">
+                    <video autoplay muted loop playsinline>
+                        <source src="media/vid2.mp4" type="video/mp4">
+                    </video>
+                    <img src="images/sample/n14.jpg" alt="Thumbnail">
+                    <div class="info">
+                        <h3>Meera Sadi</h3>
+                        <p>₹1500</p>
+                    </div>
+                </div>
+
+                <div class="qh-card" onclick="goToProductDetail('qh4')" style="cursor: pointer;">
+                    <video autoplay muted loop playsinline>
+                        <source src="media/vid2.mp4" type="video/mp4">
+                    </video>
+                    <img src="images/sample/n14.jpg" alt="Thumbnail">
+                    <div class="info">
+                        <h3>Meera Sadi</h3>
+                        <p>₹1500</p>
+                    </div>
+                </div>
+            </div>
+            <button class="arrow right">&#10095;</button>
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+    <script src="carousel.js"></script>
+        <script>
+            // Product navigation function
+                function goToProductDetail(productId) {
+                    // Store the product ID in sessionStorage to pass to detail page
+                    sessionStorage.setItem('selectedProduct', productId);
+                    // Navigate to product detail page
+                    window.location.href = 'product-detail.html';
+                }
+        </script>
+
+    <div id="footer-container"></div>
+    <div class="drawer-overlay"></div>
+</body>
+
+</html>
